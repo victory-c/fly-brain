@@ -1,0 +1,7 @@
+== 00:58:12 1) probe on results/variants/r1_s3.npz
+ DNg36_a      DNg36_a_L        L descending_neuron  5.620000  8.120000  -2.50  -4.390000
+
+-> results/rungs/conf_r1_s3/v4.0_s215/probe.json
+init_hold: 23.1 W holds 4.0 m/s
+== 00:58:57 gate v0=4.0 seed=215, max 340 min
+== 00:58:57 2) ride_slow_mu trace at v0=4.0
