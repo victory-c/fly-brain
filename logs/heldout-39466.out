@@ -8,3 +8,6 @@ replay of /tmp/tmpysk26q3j/decoder.json: upright 14.07 s (max 15.00,  81% finish
 replay of /tmp/tmpxl_zv2ih/decoder.json: upright 12.32 s (max 15.00,  56% finish)  dist  60.6 m  |y| 2.39 m  v 5.00  bailed 0  pop 37,758 sp/s  813s
 {"riders": 48, "finished": 27, "bailed": 0, "left_road": 21, "fell": 0, "lateral_mean": 2.387621301536759, "lateral_median": 2.8036749362945557, "upright_mean": 12.315811648964882, "upright_max": 15.000247955322266, "offroad_m": 3.5}
 == /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/conf_r3_s5/v4.5_s215: vminus, v 4.0, seed 301
+replay of /tmp/tmpvfy0zp0j/decoder.json: upright  7.60 s (max 14.19,   0% finish)  dist  28.7 m  |y| 2.34 m  v 4.00  bailed 0  pop 150,470 sp/s  732s
+{"riders": 48, "finished": 0, "bailed": 0, "left_road": 22, "fell": 26, "lateral_mean": 2.343981954657162, "lateral_median": 2.8875592947006226, "upright_mean": 7.604870766401291, "upright_max": 14.190229415893555, "offroad_m": 3.5}
+== done Tue Dec  1 06:06:46 PM PST 2026
