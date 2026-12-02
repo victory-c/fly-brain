@@ -1,1 +1,7 @@
 == /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/conf_r1_s4/v4.0_s215: gust301, v 4.0, seed 301
+replay of /tmp/tmpzggv7gnr/decoder.json: upright 10.62 s (max 15.00,  38% finish)  dist  40.5 m  |y| 2.58 m  v 4.00  bailed 0  pop 37,507 sp/s  1375s
+{"riders": 48, "finished": 18, "bailed": 0, "left_road": 24, "fell": 6, "lateral_mean": 2.5778128625825047, "lateral_median": 3.4210339784622192, "upright_mean": 10.624731883406639, "upright_max": 15.000247955322266, "offroad_m": 3.5}
+== /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/conf_r1_s4/v4.0_s215: gust302, v 4.0, seed 302
+replay of /tmp/tmpvldhvav3/decoder.json: upright 10.51 s (max 15.00,  27% finish)  dist  40.3 m  |y| 2.78 m  v 4.00  bailed 0  pop 38,561 sp/s  1467s
+{"riders": 48, "finished": 13, "bailed": 0, "left_road": 29, "fell": 6, "lateral_mean": 2.778379451483488, "lateral_median": 3.503235101699829, "upright_mean": 10.514728784561157, "upright_max": 15.000247955322266, "offroad_m": 3.5}
+== /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/conf_r1_s4/v4.0_s215: vplus, v 4.5, seed 301
