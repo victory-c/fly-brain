@@ -1,0 +1,4 @@
+== /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/conf_r2_s3/v4.0_s215: gust301, v 4.0, seed 301
+replay of /tmp/tmptgngpm3_/decoder.json: upright  9.06 s (max 14.04,   0% finish)  dist  34.2 m  |y| 3.37 m  v 4.00  bailed 0  pop 54,915 sp/s  400s
+{"riders": 48, "finished": 0, "bailed": 0, "left_road": 46, "fell": 2, "lateral_mean": 3.3736137532105204, "lateral_median": 3.5095943212509155, "upright_mean": 9.063653940955797, "upright_max": 14.040225982666016, "offroad_m": 3.5}
+== /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/conf_r2_s3/v4.0_s215: gust302, v 4.0, seed 302
