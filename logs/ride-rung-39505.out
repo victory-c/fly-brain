@@ -22,3 +22,12 @@ lane-filter gain starts at 0.00 with width 1.0
 gen  0  fit best   4.47 mean   0.85  upright  0.80 s (max  4.19,   0% finish)  dist   3.0 m  |y| 0.53 m  v 4.00  bailed 0  pop 70,848 sp/s  81s
 gen  1  fit best   3.85 mean   0.91  upright  0.86 s (max  3.80,   0% finish)  dist   3.3 m  |y| 0.60 m  v 4.00  bailed 0  pop 71,061 sp/s  73s
 gen  2  fit best   5.90 mean   1.53  upright  1.46 s (max  5.90,   0% finish)  dist   5.4 m  |y| 0.80 m  v 4.00  bailed 0  pop 67,305 sp/s  111s
+gen  3  fit best   5.14 mean   1.95  upright  1.85 s (max  4.85,   0% finish)  dist   6.9 m  |y| 1.48 m  v 4.00  bailed 0  pop 57,793 sp/s  92s
+gen  4  fit best   6.74 mean   3.18  upright  3.05 s (max  6.36,   0% finish)  dist  11.4 m  |y| 2.04 m  v 4.00  bailed 0  pop 55,593 sp/s  119s
+gen  5  fit best  10.13 mean   3.62  upright  3.49 s (max  9.73,   0% finish)  dist  12.9 m  |y| 2.79 m  v 4.00  bailed 0  pop 51,584 sp/s  180s
+gen  6  fit best  10.88 mean   4.31  upright  4.16 s (max 10.90,   0% finish)  dist  15.4 m  |y| 2.54 m  v 4.00  bailed 0  pop 55,651 sp/s  201s
+gen  7  fit best  13.80 mean   5.17  upright  5.00 s (max 13.35,   0% finish)  dist  18.8 m  |y| 2.84 m  v 4.00  bailed 0  pop 58,795 sp/s  245s
+gen  8  fit best  10.12 mean   6.04  upright  5.87 s (max  9.85,   0% finish)  dist  21.8 m  |y| 2.55 m  v 4.00  bailed 0  pop 57,193 sp/s  181s
+gen  9  fit best  12.74 mean   6.16  upright  5.97 s (max 12.27,   0% finish)  dist  22.4 m  |y| 2.74 m  v 4.00  bailed 0  pop 58,793 sp/s  224s
+gen 10  fit best  13.29 mean   6.51  upright  6.34 s (max 13.00,   0% finish)  dist  23.8 m  |y| 2.81 m  v 4.00  bailed 0  pop 57,569 sp/s  237s
+gen 11  fit best  13.41 mean   6.90  upright  6.73 s (max 13.70,   0% finish)  dist  25.2 m  |y| 2.76 m  v 4.00  bailed 0  pop 57,062 sp/s  249s
