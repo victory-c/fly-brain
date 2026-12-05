@@ -1,0 +1,16 @@
+        pIP1           pIP1_L        L descending_neuron  1.50  0.62  0.880000   2.49
+
+-> results/rungs/r4_s1_w1.2/top32_lane12/v4.5_s211/probe.json
+init_hold: 29.6 W holds 4.5 m/s
+== 18:57:53 CEM from a blank decoder: r4_s1_w1.2, top32_lane12, v0=4.5, seed 211, max 340 min
+Tarmac SL9 + 70 kg: 78.2 kg, self-stable 4.70..7.74 m/s; start at 4.5 m/s, gusts 5 Nm, 48 riders on cuda
+sensory gain overrides: {'hs_heading': 150.0, 'hs_lane': 50.0}
+lane filter from results/rungs/r4_s1_w1.2/top32_lane12/v4.5_s211/probe.json: 3 features: DNg09_a_R -2.9, DNa10_L +2.2, DNg31_L -1.6
+senses : VS_L 16, HS_L 5, HALT_L 104, JO_L 228, LEG1_L 45, VS_R 18, HS_R 5, HALT_R 101, JO_R 247, LEG1_R 20  (789 neurons)
+readout: DNg89_L#13854 1, DNge115_R#27615 1, DNp59(CL247)_R#10366 1, DNge183_L#20051 1, DNp47(PS293)_R#10280 1, DNg58_L#17373 1, DNge179_R#127742 1, DNg31_L#11598 1, DNbe005(PS069)_R#11916 1, DNp27_L#536048 1, DNge085_L#41969 1, DNp45(PVLP117)_R#11257 1, DNp11_R#10106 1, DNa02_R#10360 1, DNge102_L#185977 1, DNae001(DNa01)_R#11563 1, DNge129_L#11006 1, DNp51,DNpe019(PS296)_L#13254 1, DNge075_L#16536 1, DNg09_a_R#18532 1, DNg18_b_R#36260 1, DNpe022(PS271)_L#531859 1, DNg11_L#14686 1, DNge129_R#10856 1, DNg75(hb1874217622)_L#10192 1, DNg29_L#10536 1, DNg39_R#10873 1, DNb09(DNb01)_R#10411 1, DNb08(VES083)_L#12189 1, DNg55_M#15105 1, DNge104_L#556329 1, DNg54_L#12886 1, DNg09_a_R 3, DNa10_L 1, DNg31_L 1
+brain: results/variants/r4_s1.npz, 166,700 neurons, 789 driven, 37 read out, w_syn 0.3300 mV
+CEM starts from best_theta of results/rungs/r4_s1_w1.2/top32_lane12/v4.5_s211/init_hold.json; 36 new decoder weights start at 0 with width 0.1
+lane-filter gain starts at 0.00 with width 2.0
+  after warm-up, DN rates (Hz): DNg89_L#13854 3, DNp59(CL247)_R#10366 1, DNp47(PS293)_R#10280 1, DNp11_R#10106 1, DNa02_R#10360 1
+  population 2,440 spikes/s per brain
+gen  0  fit best   3.54 mean   1.21  upright  1.14 s (max  3.38,   0% finish)  dist   5.0 m  |y| 0.40 m  v 4.50  bailed 0  pop 142,979 sp/s  66s
