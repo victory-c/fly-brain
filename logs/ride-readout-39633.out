@@ -30,3 +30,10 @@ gen 13  fit best  16.07 mean  10.10  upright  9.66 s (max 15.00,  23% finish)  d
 gen 14  fit best  16.04 mean   9.77  upright  9.30 s (max 15.00,  10% finish)  dist  40.0 m  |y| 3.27 m  v 4.50  bailed 0  pop 29,125 sp/s  272s
 gen 15  fit best  16.26 mean   9.43  upright  9.00 s (max 15.00,  15% finish)  dist  38.7 m  |y| 3.25 m  v 4.50  bailed 0  pop 29,507 sp/s  272s
 gen 16  fit best  16.14 mean   9.62  upright  9.14 s (max 15.00,  25% finish)  dist  39.7 m  |y| 2.94 m  v 4.50  bailed 0  pop 28,531 sp/s  271s
+gen 17  fit best  16.30 mean   9.11  upright  8.68 s (max 15.00,  12% finish)  dist  37.4 m  |y| 3.23 m  v 4.50  bailed 0  pop 28,839 sp/s  272s
+gen 18  fit best  16.20 mean  10.03  upright  9.53 s (max 15.00,  17% finish)  dist  41.4 m  |y| 3.12 m  v 4.50  bailed 0  pop 27,663 sp/s  271s
+gen 19  fit best  16.14 mean  10.21  upright  9.73 s (max 15.00,  25% finish)  dist  42.4 m  |y| 3.03 m  v 4.50  bailed 0  pop 27,897 sp/s  272s
+gen 20  fit best  16.06 mean  10.75  upright 10.26 s (max 15.00,  25% finish)  dist  44.5 m  |y| 3.04 m  v 4.50  bailed 0  pop 28,833 sp/s  271s
+gen 21  fit best  16.05 mean  10.47  upright 10.01 s (max 15.00,  25% finish)  dist  43.4 m  |y| 3.01 m  v 4.50  bailed 0  pop 28,867 sp/s  272s
+gen 22  fit best  16.21 mean  11.22  upright 10.65 s (max 15.00,  25% finish)  dist  46.3 m  |y| 2.92 m  v 4.50  bailed 0  pop 28,541 sp/s  271s
+gen 23  fit best  16.25 mean  11.11  upright 10.59 s (max 15.00,  23% finish)  dist  46.0 m  |y| 2.98 m  v 4.50  bailed 0  pop 29,839 sp/s  272s
