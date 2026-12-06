@@ -212,5 +212,6 @@
  "sc-r0-rand32_r2_lane12-v4.5-s211": 1,
  "sc-r1_s3-top32_lane12-v4.5-s211": 1,
  "sc-r1_s4-top32_lane12-v4.5-s211": 1,
- "sc-r1_s5-top32_lane12-v4.5-s211": 1
+ "sc-r1_s5-top32_lane12-v4.5-s211": 1,
+ "sc-r2_s3-top32_lane12-v4.5-s211": 1
 }
