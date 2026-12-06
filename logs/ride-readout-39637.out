@@ -59,3 +59,9 @@ gen 42  fit best  16.25 mean  11.75  upright 11.21 s (max 15.00,  40% finish)  d
 gen 43  fit best  16.02 mean  11.38  upright 10.87 s (max 15.00,  31% finish)  dist  47.0 m  |y| 2.77 m  v 4.50  bailed 0  pop 36,670 sp/s  272s
 gen 44  fit best  16.20 mean  11.39  upright 10.87 s (max 15.00,  29% finish)  dist  47.3 m  |y| 2.96 m  v 4.50  bailed 0  pop 36,830 sp/s  272s
 gen 45  fit best  16.04 mean  10.63  upright 10.14 s (max 15.00,  23% finish)  dist  43.9 m  |y| 3.02 m  v 4.50  bailed 0  pop 38,217 sp/s  273s
+gen 46  fit best  16.15 mean  11.41  upright 10.94 s (max 15.00,  29% finish)  dist  47.4 m  |y| 2.97 m  v 4.50  bailed 0  pop 38,709 sp/s  272s
+gen 47  fit best  16.04 mean  10.19  upright  9.76 s (max 15.00,  25% finish)  dist  42.2 m  |y| 2.99 m  v 4.50  bailed 0  pop 35,299 sp/s  272s
+gen 48  fit best  16.15 mean   9.67  upright  9.24 s (max 15.00,  17% finish)  dist  40.1 m  |y| 3.13 m  v 4.50  bailed 0  pop 37,240 sp/s  273s
+gen 49  fit best  16.22 mean  12.47  upright 11.91 s (max 15.00,  35% finish)  dist  51.7 m  |y| 2.77 m  v 4.50  bailed 0  pop 36,370 sp/s  272s
+gen 50  fit best  16.05 mean  10.83  upright 10.36 s (max 15.00,  25% finish)  dist  44.8 m  |y| 2.91 m  v 4.50  bailed 0  pop 38,850 sp/s  272s
+gen 51  fit best  16.13 mean  10.40  upright  9.93 s (max 15.00,  25% finish)  dist  43.0 m  |y| 2.71 m  v 4.50  bailed 0  pop 39,070 sp/s  272s
