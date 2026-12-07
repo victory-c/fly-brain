@@ -1,0 +1,15 @@
+init_hold: 29.6 W holds 4.5 m/s
+== 06:43:50 CEM from a blank decoder: r0, bypass, v0=4.5, seed 211, max 340 min
+Tarmac SL9 + 70 kg: 78.2 kg, self-stable 4.70..7.74 m/s; start at 4.5 m/s, gusts 5 Nm, 48 riders on cuda
+sensory gain overrides: {'hs_heading': 150.0, 'hs_lane': 50.0}
+senses : VS_L 16, HS_L 5, HALT_L 104, JO_L 228, LEG1_L 45, VS_R 18, HS_R 5, HALT_R 101, JO_R 247, LEG1_R 20  (789 neurons)
+readout: VS_L 16, HS_L 5, HALT_L 104, JO_L 228, LEG1_L 45, VS_R 18, HS_R 5, HALT_R 101, JO_R 247, LEG1_R 20
+brain: brain.npz, 166,700 neurons, 789 driven, 789 read out, w_syn 0.1293 mV
+CEM starts from best_theta of results/rungs/r0/bypass/v4.5_s211/init_hold.json; 10 new decoder weights start at 0 with width 0.1
+  after warm-up, DN rates (Hz): VS_L 3, HS_L 20, HALT_L 4, JO_L 31, LEG1_L 2, VS_R 3, HS_R 19, HALT_R 3, JO_R 31, LEG1_R 2
+  population 12,177 spikes/s per brain
+gen  0  fit best   3.57 mean   0.99  upright  0.92 s (max  3.47,   0% finish)  dist   4.0 m  |y| 0.64 m  v 4.50  bailed 0  pop 60,659 sp/s  68s
+gen  1  fit best   6.25 mean   1.79  upright  1.67 s (max  5.77,   0% finish)  dist   7.1 m  |y| 1.21 m  v 4.50  bailed 0  pop 56,854 sp/s  108s
+gen  2  fit best   5.82 mean   2.49  upright  2.34 s (max  5.45,   0% finish)  dist   9.9 m  |y| 2.15 m  v 4.50  bailed 0  pop 48,234 sp/s  102s
+gen  3  fit best   9.73 mean   4.00  upright  3.79 s (max  9.23,   0% finish)  dist  16.2 m  |y| 2.84 m  v 4.50  bailed 0  pop 39,720 sp/s  170s
+gen  4  fit best  16.25 mean   4.38  upright  4.13 s (max 15.00,   2% finish)  dist  17.9 m  |y| 2.91 m  v 4.50  bailed 0  pop 40,091 sp/s  273s
