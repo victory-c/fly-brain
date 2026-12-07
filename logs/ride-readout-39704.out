@@ -1,0 +1,23 @@
+  GNG283       GNG283_L        L          cb_motor 11.00  3.120000   7.88   6.680000
+
+-> results/rungs/r3_s4/top32_lane12/v4.5_s211/probe.json
+init_hold: 29.6 W holds 4.5 m/s
+== 22:02:33 CEM from a blank decoder: r3_s4, top32_lane12, v0=4.5, seed 211, max 340 min
+Tarmac SL9 + 70 kg: 78.2 kg, self-stable 4.70..7.74 m/s; start at 4.5 m/s, gusts 5 Nm, 48 riders on cuda
+sensory gain overrides: {'hs_heading': 150.0, 'hs_lane': 50.0}
+lane filter from results/rungs/r3_s4/top32_lane12/v4.5_s211/probe.json: 12 features: DNb03_L +1.3, DNge107_R +5.1, DNg41_R -12.4, DNg49_L +4.9, DNge006_L +6.0, DNg41_L +9.6, DNa16_L +4.4, DNa06_L +9.2, DNge033_L +7.5, DNb02_L +1.9, DNp18_R -5.4, DNge052_R +3.1
+senses : VS_L 16, HS_L 5, HALT_L 104, JO_L 228, LEG1_L 45, VS_R 18, HS_R 5, HALT_R 101, JO_R 247, LEG1_R 20  (789 neurons)
+readout: DNp20_R#10059 1, DNp22(hb1560471374)_R#11872 1, DNg46_L#15442 1, DNg46_R#810937 1, DNp22_L#12306 1, DNp20_L#10162 1, DNge043(hb1499778528)_L#11458 1, DNb06_L#10888 1, DNge043(hb1499778528)_R#11500 1, DNge088_L#13133 1, DNp17_R#97614 1, DNge097_L#15448 1, DNge097_R#16935 1, DNg94_R#16731 1, DNp17_L#35398 1, DNp17_L#29685 1, DNpe014_R#14446 1, DNp17_L#27598 1, DNg94_L#28940 1, DNpe013(PS168)_L#10834 1, DNp17_L#33007 1, DNg90_L#10160 1, DNp53(PS126)_L#13212 1, DNp17_R#34023 1, DNge085_R#49690 1, DNp17_L#35630 1, DNge087_R#23667 1, DNpe014_L#33788 1, DNge085_L#36623 1, DNge179_L#34649 1, DNge087_L#22645 1, DNp17(DNp16/17)_R#90235 1, DNb03_L 2, DNge107_R 1, DNg41_R 1, DNg49_L 1, DNge006_L 1, DNg41_L 1, DNa16_L 1, DNa06_L 1, DNge033_L 1, DNb02_L 2, DNp18_R 1, DNge052_R 1
+brain: results/variants/r3_s4.npz, 166,700 neurons, 789 driven, 46 read out, w_syn 0.1293 mV
+CEM starts from best_theta of results/rungs/r3_s4/top32_lane12/v4.5_s211/init_hold.json; 45 new decoder weights start at 0 with width 0.1
+lane-filter gain starts at 0.00 with width 2.0
+  after warm-up, DN rates (Hz): DNp20_R#10059 22, DNg46_L#15442 1, DNg46_R#810937 1, DNp20_L#10162 37, DNge043(hb1499778528)_L#11458 3, DNb06_L#10888 23, DNge043(hb1499778528)_R#11500 5, DNpe013(PS168)_L#10834 1, DNpe014_L#33788 4, DNb03_L 7, DNge107_R 9, DNg41_R 20, DNg49_L 3, DNge006_L 1, DNg41_L 19, DNa16_L 1, DNa06_L 2, DNge033_L 1, DNp18_R 45
+  population 8,121 spikes/s per brain
+gen  0  fit best   3.54 mean   0.86  upright  0.80 s (max  3.38,   0% finish)  dist   3.5 m  |y| 0.47 m  v 4.50  bailed 0  pop 62,194 sp/s  67s
+gen  1  fit best   7.31 mean   1.40  upright  1.31 s (max  7.03,   0% finish)  dist   5.7 m  |y| 0.82 m  v 4.50  bailed 0  pop 57,380 sp/s  132s
+gen  2  fit best   6.61 mean   1.81  upright  1.71 s (max  6.54,   0% finish)  dist   7.3 m  |y| 0.93 m  v 4.50  bailed 0  pop 56,270 sp/s  123s
+gen  3  fit best  12.76 mean   4.05  upright  3.82 s (max 12.00,   0% finish)  dist  16.2 m  |y| 1.98 m  v 4.50  bailed 0  pop 49,482 sp/s  221s
+gen  4  fit best  11.19 mean   3.88  upright  3.68 s (max 10.87,   0% finish)  dist  15.5 m  |y| 2.45 m  v 4.50  bailed 0  pop 49,942 sp/s  201s
+gen  5  fit best  16.20 mean   4.86  upright  4.59 s (max 15.00,   2% finish)  dist  19.8 m  |y| 2.39 m  v 4.50  bailed 0  pop 48,758 sp/s  276s
+gen  6  fit best  13.00 mean   5.64  upright  5.35 s (max 12.76,   0% finish)  dist  22.9 m  |y| 2.89 m  v 4.50  bailed 0  pop 44,640 sp/s  235s
+gen  7  fit best  15.53 mean   6.81  upright  6.50 s (max 15.00,   2% finish)  dist  27.9 m  |y| 2.72 m  v 4.50  bailed 0  pop 45,062 sp/s  276s
