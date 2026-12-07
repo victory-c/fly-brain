@@ -66,3 +66,12 @@ gen 49  fit best  15.89 mean  10.54  upright 10.12 s (max 15.00,  17% finish)  d
 gen 50  fit best  16.08 mean  11.24  upright 10.76 s (max 15.00,  23% finish)  dist  46.5 m  |y| 2.73 m  v 4.50  bailed 0  pop 45,981 sp/s  274s
 gen 51  fit best  16.09 mean  11.90  upright 11.46 s (max 15.00,  33% finish)  dist  49.4 m  |y| 2.67 m  v 4.50  bailed 0  pop 41,752 sp/s  274s
 gen 52  fit best  16.06 mean  11.52  upright 11.10 s (max 15.00,  31% finish)  dist  48.0 m  |y| 2.56 m  v 4.50  bailed 0  pop 42,379 sp/s  274s
+gen 53  fit best  16.08 mean  12.00  upright 11.50 s (max 15.00,  31% finish)  dist  49.9 m  |y| 2.35 m  v 4.50  bailed 0  pop 39,653 sp/s  274s
+gen 54  fit best  16.03 mean  11.26  upright 10.85 s (max 15.00,  35% finish)  dist  47.0 m  |y| 2.47 m  v 4.50  bailed 0  pop 40,458 sp/s  274s
+gen 55  fit best  15.94 mean  11.87  upright 11.45 s (max 15.00,  38% finish)  dist  49.6 m  |y| 2.68 m  v 4.50  bailed 0  pop 39,244 sp/s  274s
+gen 56  fit best  16.14 mean  12.93  upright 12.37 s (max 15.00,  38% finish)  dist  53.7 m  |y| 2.49 m  v 4.50  bailed 0  pop 39,695 sp/s  274s
+gen 57  fit best  16.12 mean  11.55  upright 11.09 s (max 15.00,  25% finish)  dist  48.1 m  |y| 2.82 m  v 4.50  bailed 0  pop 39,994 sp/s  274s
+gen 58  fit best  16.07 mean  13.21  upright 12.68 s (max 15.00,  46% finish)  dist  54.9 m  |y| 2.47 m  v 4.50  bailed 0  pop 36,141 sp/s  274s
+gen 59  fit best  16.14 mean  12.32  upright 11.74 s (max 15.00,  38% finish)  dist  50.9 m  |y| 2.53 m  v 4.50  bailed 0  pop 43,217 sp/s  274s
+done: best fitness 16.22, results -> results/rungs/r3_s3/top32_lane12/v4.5_s211/cem.json  (264.1 min)
+== done Sun Dec  6 08:29:56 PM PST 2026
