@@ -219,5 +219,6 @@
  "sc-r3_s3-top32_lane12-v4.5-s211": 1,
  "sc-r3_s4-top32_lane12-v4.5-s211": 1,
  "sc-r3_s5-top32_lane12-v4.5-s211": 1,
- "sc-r0-bypass-v4.5-s211": 1
+ "sc-r0-bypass-v4.5-s211": 1,
+ "sc-r0-bypass-v4.0-s211": 1
 }
