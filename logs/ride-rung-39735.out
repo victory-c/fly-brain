@@ -21,3 +21,11 @@ lane-filter gain starts at 0.00 with width 1.0
   population 6,421 spikes/s per brain
 gen  0  fit best   4.47 mean   0.90  upright  0.84 s (max  4.21,   0% finish)  dist   3.7 m  |y| 0.45 m  v 4.50  bailed 0  pop 50,822 sp/s  80s
 gen  1  fit best  11.02 mean   1.36  upright  1.28 s (max 10.87,   0% finish)  dist   5.5 m  |y| 0.78 m  v 4.50  bailed 0  pop 53,441 sp/s  199s
+gen  2  fit best   8.69 mean   1.79  upright  1.68 s (max  8.41,   0% finish)  dist   7.2 m  |y| 1.01 m  v 4.50  bailed 0  pop 48,737 sp/s  155s
+gen  3  fit best   6.93 mean   2.04  upright  1.91 s (max  6.75,   0% finish)  dist   8.2 m  |y| 0.98 m  v 4.50  bailed 0  pop 46,671 sp/s  126s
+gen  4  fit best  12.44 mean   3.24  upright  3.07 s (max 11.79,   0% finish)  dist  13.0 m  |y| 2.14 m  v 4.50  bailed 0  pop 42,818 sp/s  217s
+gen  5  fit best  12.89 mean   4.24  upright  4.03 s (max 12.29,   0% finish)  dist  17.0 m  |y| 2.65 m  v 4.50  bailed 0  pop 35,761 sp/s  226s
+gen  6  fit best  16.20 mean   5.48  upright  5.22 s (max 15.00,   2% finish)  dist  21.9 m  |y| 2.99 m  v 4.50  bailed 0  pop 33,880 sp/s  275s
+gen  7  fit best  14.33 mean   5.26  upright  5.03 s (max 13.73,   0% finish)  dist  21.1 m  |y| 2.65 m  v 4.50  bailed 0  pop 36,483 sp/s  252s
+gen  8  fit best  15.72 mean   7.02  upright  6.68 s (max 15.00,   2% finish)  dist  28.1 m  |y| 2.66 m  v 4.50  bailed 0  pop 36,818 sp/s  275s
+gen  9  fit best  15.95 mean   6.60  upright  6.29 s (max 15.00,   6% finish)  dist  26.5 m  |y| 2.74 m  v 4.50  bailed 0  pop 37,237 sp/s  275s
