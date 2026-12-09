@@ -53,3 +53,9 @@ gen 30  fit best  16.23 mean  10.68  upright 10.18 s (max 15.00,  29% finish)  d
 gen 31  fit best  16.15 mean  11.12  upright 10.61 s (max 15.00,  35% finish)  dist  46.3 m  |y| 2.36 m  v 4.50  bailed 0  pop 48,227 sp/s  275s
 gen 32  fit best  16.24 mean  11.42  upright 10.86 s (max 15.00,  44% finish)  dist  47.6 m  |y| 2.14 m  v 4.50  bailed 0  pop 46,551 sp/s  275s
 gen 33  fit best  16.21 mean  11.46  upright 10.99 s (max 15.00,  42% finish)  dist  48.1 m  |y| 2.46 m  v 4.50  bailed 0  pop 47,087 sp/s  275s
+gen 34  fit best  16.13 mean  10.58  upright 10.19 s (max 15.00,  35% finish)  dist  44.7 m  |y| 2.53 m  v 4.50  bailed 0  pop 46,631 sp/s  275s
+gen 35  fit best  16.16 mean  10.91  upright 10.43 s (max 15.00,  44% finish)  dist  45.9 m  |y| 2.31 m  v 4.50  bailed 0  pop 46,682 sp/s  275s
+gen 36  fit best  16.22 mean  11.63  upright 11.12 s (max 15.00,  40% finish)  dist  48.7 m  |y| 2.31 m  v 4.50  bailed 0  pop 48,259 sp/s  275s
+gen 37  fit best  16.20 mean  11.85  upright 11.32 s (max 15.00,  40% finish)  dist  49.6 m  |y| 2.35 m  v 4.50  bailed 0  pop 48,047 sp/s  275s
+gen 38  fit best  16.17 mean  12.06  upright 11.50 s (max 15.00,  42% finish)  dist  50.6 m  |y| 2.18 m  v 4.50  bailed 0  pop 48,360 sp/s  275s
+gen 39  fit best  16.12 mean  11.04  upright 10.52 s (max 15.00,  33% finish)  dist  46.3 m  |y| 2.50 m  v 4.50  bailed 0  pop 47,154 sp/s  275s
