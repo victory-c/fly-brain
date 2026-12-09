@@ -1,0 +1,7 @@
+== 06:57:38 1) probe on brain.npz
+  GNG647       GNG647_R        R          cb_motor  8.00 13.120000  -5.120000  -5.440000
+
+-> results/rungs/conf_model_tmbr22/v4.5_s211/probe.json
+init_hold: 29.6 W holds 4.5 m/s
+== 06:58:22 gate v0=4.5 seed=211, max 340 min
+== 06:58:22 2) ride_slow_mu trace at v0=4.5
