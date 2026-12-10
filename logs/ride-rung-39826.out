@@ -74,3 +74,10 @@ gen 51  fit best  16.18 mean  11.59  upright 11.08 s (max 15.00,  29% finish)  d
 gen 52  fit best  16.04 mean  11.91  upright 11.38 s (max 15.00,  38% finish)  dist  49.8 m  |y| 2.50 m  v 4.50  bailed 0  pop 30,128 sp/s  272s
 gen 53  fit best  16.16 mean  11.48  upright 10.98 s (max 15.00,  40% finish)  dist  47.9 m  |y| 2.52 m  v 4.50  bailed 0  pop 30,045 sp/s  272s
 gen 54  fit best  16.22 mean  10.46  upright 10.02 s (max 15.00,  25% finish)  dist  43.8 m  |y| 2.70 m  v 4.50  bailed 0  pop 31,998 sp/s  271s
+gen 55  fit best  16.25 mean  12.14  upright 11.64 s (max 15.00,  42% finish)  dist  50.8 m  |y| 2.53 m  v 4.50  bailed 0  pop 29,441 sp/s  271s
+gen 56  fit best  16.20 mean  10.33  upright  9.92 s (max 15.00,  17% finish)  dist  42.9 m  |y| 3.00 m  v 4.50  bailed 0  pop 31,618 sp/s  271s
+gen 57  fit best  16.18 mean  10.76  upright 10.28 s (max 15.00,  21% finish)  dist  44.7 m  |y| 2.89 m  v 4.50  bailed 0  pop 30,674 sp/s  270s
+gen 58  fit best  16.11 mean  11.73  upright 11.16 s (max 15.00,  38% finish)  dist  48.4 m  |y| 2.43 m  v 4.50  bailed 0  pop 32,534 sp/s  271s
+gen 59  fit best  16.17 mean  11.52  upright 10.97 s (max 15.00,  31% finish)  dist  48.1 m  |y| 2.72 m  v 4.50  bailed 0  pop 31,813 sp/s  271s
+done: best fitness 16.25, results -> results/rungs/conf_model_tmbr22/v4.5_s212/cem.json  (261.9 min)
+== done Wed Dec  9 03:50:08 PM PST 2026
