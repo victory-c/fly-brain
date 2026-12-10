@@ -1,0 +1,7 @@
+== 14:56:24 1) probe on brain.npz
+ DNge086              DNge086_R        R descending_neuron  3.500000  9.500000  -6.000000  -8.760000
+
+-> results/rungs/conf_model_tau5.5/v4.5_s211/probe.json
+init_hold: 29.6 W holds 4.5 m/s
+== 14:57:09 gate v0=4.5 seed=211, max 340 min
+== 14:57:09 2) ride_slow_mu trace at v0=4.5
