@@ -1,0 +1,1808 @@
+{
+ "HS": [
+  {
+   "type": "GNG283",
+   "instance": "GNG283_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 14.375,
+   "hz_R": 5.625,
+   "diff": 8.75,
+   "z": 7.8379998207092285
+  },
+  {
+   "type": "GNG283",
+   "instance": "GNG283(hb2180780757)_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 23.375,
+   "hz_R": 33.125,
+   "diff": -9.75,
+   "z": -6.622000217437744
+  },
+  {
+   "type": "GNG647",
+   "instance": "GNG647_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 8.25,
+   "hz_R": 15.625,
+   "diff": -7.375,
+   "z": -6.539999961853027
+  },
+  {
+   "type": "DNg41",
+   "instance": "DNg41(hb5813024629)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 33.5,
+   "hz_R": 45.125,
+   "diff": -11.625,
+   "z": -5.144000053405762
+  },
+  {
+   "type": "DNp18",
+   "instance": "DNp18_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 36.5,
+   "hz_R": 30.5,
+   "diff": 6.0,
+   "z": 4.61899995803833
+  },
+  {
+   "type": "DNp15",
+   "instance": "DNp15_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 34.0,
+   "hz_R": 40.875,
+   "diff": -6.875,
+   "z": -4.257999897003174
+  },
+  {
+   "type": "GNG653",
+   "instance": "GNG653_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 6.625,
+   "hz_R": 3.625,
+   "diff": 3.0,
+   "z": 4.013999938964844
+  },
+  {
+   "type": "DNb03",
+   "instance": "DNb03_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 14.75,
+   "hz_R": 8.5,
+   "diff": 6.25,
+   "z": 3.934000015258789
+  },
+  {
+   "type": "DNg41",
+   "instance": "DNg41_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 43.875,
+   "hz_R": 33.25,
+   "diff": 10.625,
+   "z": 3.869999885559082
+  },
+  {
+   "type": "GNG647",
+   "instance": "GNG647_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 5.25,
+   "hz_R": 2.0,
+   "diff": 3.25,
+   "z": 3.622999906539917
+  },
+  {
+   "type": "DNge006",
+   "instance": "DNge006_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 13.5,
+   "hz_R": 10.0,
+   "diff": 3.5,
+   "z": 3.447000026702881
+  },
+  {
+   "type": "DNb03",
+   "instance": "DNb03_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 17.0,
+   "hz_R": 10.75,
+   "diff": 6.25,
+   "z": 3.315000057220459
+  },
+  {
+   "type": "ADNM1 MN",
+   "instance": "ADNM1 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 4.5,
+   "hz_R": 1.375,
+   "diff": 3.125,
+   "z": 3.2309999465942383
+  },
+  {
+   "type": "DNa16",
+   "instance": "DNa16(PS014)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 15.625,
+   "hz_R": 18.75,
+   "diff": -3.125,
+   "z": -3.140000104904175
+  },
+  {
+   "type": "GNG653",
+   "instance": "GNG653_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 21.125,
+   "hz_R": 25.875,
+   "diff": -4.75,
+   "z": -3.0850000381469727
+  },
+  {
+   "type": "ADNM1 MN",
+   "instance": "ADNM1 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 7.5,
+   "hz_R": 10.875,
+   "diff": -3.375,
+   "z": -3.0399999618530273
+  },
+  {
+   "type": "GNG648",
+   "instance": "GNG648_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 10.0,
+   "hz_R": 7.5,
+   "diff": 2.5,
+   "z": 3.015000104904175
+  },
+  {
+   "type": "DNp15",
+   "instance": "DNp15_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 18.5,
+   "hz_R": 12.75,
+   "diff": 5.75,
+   "z": 3.009999990463257
+  },
+  {
+   "type": "MNnm10",
+   "instance": "MNnm10_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 2.0,
+   "hz_R": 0.625,
+   "diff": 1.375,
+   "z": 2.953000068664551
+  },
+  {
+   "type": "DNg31",
+   "instance": "DNg31_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 3.75,
+   "hz_R": 6.375,
+   "diff": -2.625,
+   "z": -2.930000066757202
+  },
+  {
+   "type": "DNge086",
+   "instance": "DNge086_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 8.75,
+   "hz_R": 11.875,
+   "diff": -3.125,
+   "z": -2.690000057220459
+  },
+  {
+   "type": "GNG276",
+   "instance": "GNG276_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 2.5,
+   "hz_R": 1.125,
+   "diff": 1.375,
+   "z": 2.677999973297119
+  },
+  {
+   "type": "CvN5",
+   "instance": "CvN5_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 1.375,
+   "hz_R": 0.25,
+   "diff": 1.125,
+   "z": 2.6679999828338623
+  },
+  {
+   "type": "DNg13",
+   "instance": "DNg13_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 8.875,
+   "hz_R": 6.5,
+   "diff": 2.375,
+   "z": 2.61299991607666
+  },
+  {
+   "type": "DNg99",
+   "instance": "DNg99_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 8.75,
+   "hz_R": 6.5,
+   "diff": 2.25,
+   "z": 2.611999988555908
+  },
+  {
+   "type": "DNp18",
+   "instance": "DNp18_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 38.625,
+   "hz_R": 43.625,
+   "diff": -5.0,
+   "z": -2.5940001010894775
+  },
+  {
+   "type": "DNg15",
+   "instance": "DNg15_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 10.375,
+   "hz_R": 8.25,
+   "diff": 2.125,
+   "z": 2.5239999294281006
+  },
+  {
+   "type": "DNge037",
+   "instance": "DNge037_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 4.5,
+   "hz_R": 6.125,
+   "diff": -1.625,
+   "z": -2.507999897003174
+  },
+  {
+   "type": "DNa16",
+   "instance": "DNa16(PS014)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 9.25,
+   "hz_R": 7.0,
+   "diff": 2.25,
+   "z": 2.4609999656677246
+  },
+  {
+   "type": "MNhm03",
+   "instance": "MNhm03_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 8.875,
+   "hz_R": 6.5,
+   "diff": 2.375,
+   "z": 2.434999942779541
+  },
+  {
+   "type": "GNG276",
+   "instance": "GNG276_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 10.0,
+   "hz_R": 13.25,
+   "diff": -3.25,
+   "z": -2.3989999294281006
+  },
+  {
+   "type": "DNg89",
+   "instance": "DNg89_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 14.0,
+   "hz_R": 16.0,
+   "diff": -2.0,
+   "z": -2.3589999675750732
+  },
+  {
+   "type": "DNa01",
+   "instance": "DNa01(VES006)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 2.0,
+   "hz_R": 3.5,
+   "diff": -1.5,
+   "z": -2.3529999256134033
+  },
+  {
+   "type": "DNg89",
+   "instance": "DNg89_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 7.0,
+   "hz_R": 5.5,
+   "diff": 1.5,
+   "z": 2.3529999256134033
+  },
+  {
+   "type": "DNge107",
+   "instance": "DNge107_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 27.875,
+   "hz_R": 25.0,
+   "diff": 2.875,
+   "z": 2.2679998874664307
+  },
+  {
+   "type": "DNp19",
+   "instance": "DNp19_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 16.0,
+   "hz_R": 18.125,
+   "diff": -2.125,
+   "z": -2.253999948501587
+  },
+  {
+   "type": "DNa06",
+   "instance": "DNa06(PS039)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 25.75,
+   "hz_R": 22.0,
+   "diff": 3.75,
+   "z": 2.11299991607666
+  },
+  {
+   "type": "MNhm03",
+   "instance": "MNhm03_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 13.625,
+   "hz_R": 15.5,
+   "diff": -1.875,
+   "z": -2.0829999446868896
+  },
+  {
+   "type": "DNb02",
+   "instance": "DNb02_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 3.875,
+   "hz_R": 5.25,
+   "diff": -1.375,
+   "z": -2.065000057220459
+  },
+  {
+   "type": "MDN",
+   "instance": "MDN_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 1.375,
+   "hz_R": 0.5,
+   "diff": 0.875,
+   "z": 2.0309998989105225
+  },
+  {
+   "type": "DNg29",
+   "instance": "DNg29_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 40.25,
+   "hz_R": 41.875,
+   "diff": -1.625,
+   "z": -1.9520000219345093
+  },
+  {
+   "type": "DNge033",
+   "instance": "DNge033_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 22.75,
+   "hz_R": 20.0,
+   "diff": 2.75,
+   "z": 1.9479999542236328
+  },
+  {
+   "type": "DNa03",
+   "instance": "DNa03_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 6.125,
+   "hz_R": 3.875,
+   "diff": 2.25,
+   "z": 1.944000005722046
+  },
+  {
+   "type": "MNnm11",
+   "instance": "MNnm11_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 9.75,
+   "hz_R": 12.75,
+   "diff": -3.0,
+   "z": -1.902999997138977
+  },
+  {
+   "type": "DNg111",
+   "instance": "DNg111(hb1573072464)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 6.5,
+   "hz_R": 7.5,
+   "diff": -1.0,
+   "z": -1.8860000371932983
+  },
+  {
+   "type": "MNnm13",
+   "instance": "MNnm13_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 1.5,
+   "hz_R": 0.625,
+   "diff": 0.875,
+   "z": 1.878999948501587
+  },
+  {
+   "type": "DNbe001",
+   "instance": "DNbe001(PS103)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 64.875,
+   "hz_R": 66.25,
+   "diff": -1.375,
+   "z": -1.8240000009536743
+  },
+  {
+   "type": "DNge101",
+   "instance": "DNge101_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 2.25,
+   "hz_R": 3.75,
+   "diff": -1.5,
+   "z": -1.7890000343322754
+  },
+  {
+   "type": "STTMm",
+   "instance": "STTMm_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 1.875,
+   "hz_R": 1.125,
+   "diff": 0.75,
+   "z": 1.75
+  },
+  {
+   "type": "DNpe013",
+   "instance": "DNpe013(PS168)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 10.875,
+   "hz_R": 9.0,
+   "diff": 1.875,
+   "z": 1.7330000400543213
+  },
+  {
+   "type": "DNp21",
+   "instance": "DNp21(PS236)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 17.5,
+   "hz_R": 19.25,
+   "diff": -1.75,
+   "z": -1.7300000190734863
+  },
+  {
+   "type": "DNpe023",
+   "instance": "DNpe023(LAL201)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 6.25,
+   "hz_R": 4.375,
+   "diff": 1.875,
+   "z": 1.7050000429153442
+  },
+  {
+   "type": "DNge031",
+   "instance": "DNge031_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 20.0,
+   "hz_R": 22.75,
+   "diff": -2.75,
+   "z": -1.6610000133514404
+  },
+  {
+   "type": "MNnm08",
+   "instance": "MNnm08_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 2.375,
+   "hz_R": 1.5,
+   "diff": 0.875,
+   "z": 1.656000018119812
+  },
+  {
+   "type": "DNge043",
+   "instance": "DNge043(hb1499778528)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 18.0,
+   "hz_R": 16.75,
+   "diff": 1.25,
+   "z": 1.6330000162124634
+  },
+  {
+   "type": "hg1 MN",
+   "instance": "hg1 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 11.375,
+   "hz_R": 12.625,
+   "diff": -1.25,
+   "z": -1.5859999656677246
+  },
+  {
+   "type": "DNb02",
+   "instance": "DNb02_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 3.25,
+   "hz_R": 4.375,
+   "diff": -1.125,
+   "z": -1.5579999685287476
+  },
+  {
+   "type": "DNpe004",
+   "instance": "DNpe004_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 3.0,
+   "hz_R": 4.375,
+   "diff": -1.375,
+   "z": -1.5269999504089355
+  },
+  {
+   "type": "DNp20",
+   "instance": "DNp20_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 41.25,
+   "hz_R": 42.875,
+   "diff": -1.625,
+   "z": -1.5069999694824219
+  },
+  {
+   "type": "MNnm10",
+   "instance": "MNnm10_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 1.5,
+   "hz_R": 0.75,
+   "diff": 0.75,
+   "z": 1.434000015258789
+  }
+ ],
+ "VS": [
+  {
+   "type": "DNg46",
+   "instance": "DNg46_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.125,
+   "hz_R": 29.25,
+   "diff": -29.125,
+   "z": -43.74100112915039
+  },
+  {
+   "type": "DNp20",
+   "instance": "DNp20_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 20.5,
+   "hz_R": 60.625,
+   "diff": -40.125,
+   "z": -27.33799934387207
+  },
+  {
+   "type": "DNp20",
+   "instance": "DNp20_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 68.875,
+   "hz_R": 36.5,
+   "diff": 32.375,
+   "z": 27.16900062561035
+  },
+  {
+   "type": "DNp22",
+   "instance": "DNp22(hb1560471374)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.5,
+   "hz_R": 33.0,
+   "diff": -32.5,
+   "z": -25.01799964904785
+  },
+  {
+   "type": "DNp22",
+   "instance": "DNp22_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 19.375,
+   "hz_R": 0.0,
+   "diff": 19.375,
+   "z": 21.947999954223633
+  },
+  {
+   "type": "DNg46",
+   "instance": "DNg46_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 23.875,
+   "hz_R": 0.0,
+   "diff": 23.875,
+   "z": 19.608999252319336
+  },
+  {
+   "type": "DNb06",
+   "instance": "DNb06_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 58.625,
+   "hz_R": 35.125,
+   "diff": 23.5,
+   "z": 17.704999923706055
+  },
+  {
+   "type": "DNp17",
+   "instance": "DNp17_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 7.25,
+   "hz_R": 0.0,
+   "diff": 7.25,
+   "z": 15.78600025177002
+  },
+  {
+   "type": "CvN6",
+   "instance": "CvN6_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 11.0,
+   "hz_R": 0.0,
+   "diff": 11.0,
+   "z": 14.666999816894531
+  },
+  {
+   "type": "DNge043",
+   "instance": "DNge043(hb1499778528)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 26.75,
+   "hz_R": 45.625,
+   "diff": -18.875,
+   "z": -14.180999755859375
+  },
+  {
+   "type": "DNg94",
+   "instance": "DNg94_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.75,
+   "hz_R": 11.5,
+   "diff": -10.75,
+   "z": -13.350000381469727
+  },
+  {
+   "type": "CvN7",
+   "instance": "CvN7_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 12.25,
+   "hz_R": 2.25,
+   "diff": 10.0,
+   "z": 12.8100004196167
+  },
+  {
+   "type": "DNge043",
+   "instance": "DNge043(hb1499778528)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 35.5,
+   "hz_R": 13.0,
+   "diff": 22.5,
+   "z": 12.420999526977539
+  },
+  {
+   "type": "DNp17",
+   "instance": "DNp17_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 3.75,
+   "hz_R": 0.0,
+   "diff": 3.75,
+   "z": 10.954000473022461
+  },
+  {
+   "type": "DNp17",
+   "instance": "DNp17_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.0,
+   "hz_R": 2.625,
+   "diff": -2.625,
+   "z": -10.668000221252441
+  },
+  {
+   "type": "DNp17",
+   "instance": "DNp17(DNp16/17)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.0,
+   "hz_R": 6.125,
+   "diff": -6.125,
+   "z": -9.824999809265137
+  },
+  {
+   "type": "DNpe014",
+   "instance": "DNpe014_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.75,
+   "hz_R": 6.25,
+   "diff": -5.5,
+   "z": -9.60200023651123
+  },
+  {
+   "type": "DNpe013",
+   "instance": "DNpe013(PS168)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 7.5,
+   "hz_R": 18.5,
+   "diff": -11.0,
+   "z": -9.48900032043457
+  },
+  {
+   "type": "DNpe013",
+   "instance": "DNpe013(PS168)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 17.625,
+   "hz_R": 4.25,
+   "diff": 13.375,
+   "z": 9.335000038146973
+  },
+  {
+   "type": "DNg94",
+   "instance": "DNg94_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 7.25,
+   "hz_R": 1.5,
+   "diff": 5.75,
+   "z": 9.109000205993652
+  },
+  {
+   "type": "DNg90",
+   "instance": "DNg90_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 6.25,
+   "hz_R": 0.375,
+   "diff": 5.875,
+   "z": 8.67199993133545
+  },
+  {
+   "type": "DNge088",
+   "instance": "DNge088_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 8.75,
+   "hz_R": 0.0,
+   "diff": 8.75,
+   "z": 8.164999961853027
+  },
+  {
+   "type": "CvN6",
+   "instance": "CvN6_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 0.125,
+   "hz_R": 9.125,
+   "diff": -9.0,
+   "z": -7.685999870300293
+  },
+  {
+   "type": "DNg90",
+   "instance": "DNg90(hb1467707486)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 3.375,
+   "hz_R": 9.875,
+   "diff": -6.5,
+   "z": -7.298999786376953
+  },
+  {
+   "type": "CvN7",
+   "instance": "CvN7_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 0.875,
+   "hz_R": 10.0,
+   "diff": -9.125,
+   "z": -7.26800012588501
+  },
+  {
+   "type": "DNpe014",
+   "instance": "DNpe014_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.0,
+   "hz_R": 2.0,
+   "diff": -2.0,
+   "z": -6.5320000648498535
+  },
+  {
+   "type": "MNnm10",
+   "instance": "MNnm10_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 3.375,
+   "hz_R": 0.875,
+   "diff": 2.5,
+   "z": 6.099999904632568
+  },
+  {
+   "type": "DNge097",
+   "instance": "DNge097_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.0,
+   "hz_R": 2.625,
+   "diff": -2.625,
+   "z": -6.093999862670898
+  },
+  {
+   "type": "DNp17",
+   "instance": "DNp17_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.0,
+   "hz_R": 1.5,
+   "diff": -1.5,
+   "z": -6.0
+  },
+  {
+   "type": "DNbe007",
+   "instance": "DNbe007(VES042)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 0.0,
+   "hz_R": 1.25,
+   "diff": -1.25,
+   "z": -5.34499979019165
+  },
+  {
+   "type": "PS348",
+   "instance": "PS348_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 4.0,
+   "hz_R": 0.5,
+   "diff": 3.5,
+   "z": 5.111999988555908
+  },
+  {
+   "type": "DNbe007",
+   "instance": "DNbe007(VES042)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.5,
+   "hz_R": 2.25,
+   "diff": -1.75,
+   "z": -5.111999988555908
+  },
+  {
+   "type": "CvN5",
+   "instance": "CvN5_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 5.375,
+   "hz_R": 0.375,
+   "diff": 5.0,
+   "z": 5.010000228881836
+  },
+  {
+   "type": "DNge107",
+   "instance": "DNge107_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 9.125,
+   "hz_R": 3.625,
+   "diff": 5.5,
+   "z": 4.78000020980835
+  },
+  {
+   "type": "DNpe014",
+   "instance": "DNpe014_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 10.625,
+   "hz_R": 7.5,
+   "diff": 3.125,
+   "z": 4.295000076293945
+  },
+  {
+   "type": "PS348",
+   "instance": "PS348(hb1622540849)_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 1.625,
+   "hz_R": 5.0,
+   "diff": -3.375,
+   "z": -4.276000022888184
+  },
+  {
+   "type": "DNpe014",
+   "instance": "DNpe014_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 2.25,
+   "hz_R": 0.375,
+   "diff": 1.875,
+   "z": 4.1020002365112305
+  },
+  {
+   "type": "DNpe003",
+   "instance": "DNpe003(VES081)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 0.375,
+   "hz_R": 1.875,
+   "diff": -1.5,
+   "z": -4.057000160217285
+  },
+  {
+   "type": "DNg49",
+   "instance": "DNg49_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 24.0,
+   "hz_R": 16.375,
+   "diff": 7.625,
+   "z": 3.9059998989105225
+  },
+  {
+   "type": "DNg11",
+   "instance": "DNg11_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.0,
+   "hz_R": 1.875,
+   "diff": -1.875,
+   "z": -3.8889999389648438
+  },
+  {
+   "type": "DNp53",
+   "instance": "DNp53(PS126)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 7.75,
+   "hz_R": 3.0,
+   "diff": 4.75,
+   "z": 3.8480000495910645
+  },
+  {
+   "type": "DNge091",
+   "instance": "DNge091_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 10.875,
+   "hz_R": 8.75,
+   "diff": 2.125,
+   "z": 3.7660000324249268
+  },
+  {
+   "type": "DNbe003",
+   "instance": "DNbe003(hb5813024933)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.25,
+   "hz_R": 1.75,
+   "diff": -1.5,
+   "z": -3.618000030517578
+  },
+  {
+   "type": "DNb02",
+   "instance": "DNb02_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 4.0,
+   "hz_R": 2.0,
+   "diff": 2.0,
+   "z": 3.578000068664551
+  },
+  {
+   "type": "MNnm13",
+   "instance": "MNnm13_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.125,
+   "hz_R": 1.25,
+   "diff": -1.125,
+   "z": -3.565000057220459
+  },
+  {
+   "type": "DNge107",
+   "instance": "DNge107_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 23.5,
+   "hz_R": 26.625,
+   "diff": -3.125,
+   "z": -3.4059998989105225
+  },
+  {
+   "type": "DNge138",
+   "instance": "DNge138_M",
+   "somaSide": "M",
+   "superclass": "descending_neuron",
+   "hz_L": 12.5,
+   "hz_R": 16.125,
+   "diff": -3.625,
+   "z": -3.3970000743865967
+  },
+  {
+   "type": "DNg89",
+   "instance": "DNg89_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 13.625,
+   "hz_R": 10.0,
+   "diff": 3.625,
+   "z": 3.374000072479248
+  },
+  {
+   "type": "DNge097",
+   "instance": "DNge097_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 2.375,
+   "hz_R": 0.0,
+   "diff": 2.375,
+   "z": 3.365000009536743
+  },
+  {
+   "type": "DNge125",
+   "instance": "DNge125_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 4.625,
+   "hz_R": 1.875,
+   "diff": 2.75,
+   "z": 3.365000009536743
+  },
+  {
+   "type": "DNge053",
+   "instance": "DNge053_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 0.25,
+   "hz_R": 1.125,
+   "diff": -0.875,
+   "z": -3.3469998836517334
+  },
+  {
+   "type": "CvN5",
+   "instance": "CvN5_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 0.625,
+   "hz_R": 2.625,
+   "diff": -2.0,
+   "z": -3.2829999923706055
+  },
+  {
+   "type": "Sternal posterior rotator MN",
+   "instance": "Sternal posterior rotator MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 1.5,
+   "hz_R": 0.5,
+   "diff": 1.0,
+   "z": 3.2660000324249268
+  },
+  {
+   "type": "DNge006",
+   "instance": "DNge006_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 18.375,
+   "hz_R": 14.375,
+   "diff": 4.0,
+   "z": 3.236999988555908
+  },
+  {
+   "type": "DNb02",
+   "instance": "DNb02_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 3.625,
+   "hz_R": 1.875,
+   "diff": 1.75,
+   "z": 3.072999954223633
+  },
+  {
+   "type": "Tergotr. MN",
+   "instance": "Tergotr. MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 1.875,
+   "hz_R": 0.5,
+   "diff": 1.375,
+   "z": 3.065999984741211
+  },
+  {
+   "type": "DNge127",
+   "instance": "DNge127_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 1.125,
+   "hz_R": 2.5,
+   "diff": -1.375,
+   "z": -3.065999984741211
+  },
+  {
+   "type": "MNnm13",
+   "instance": "MNnm13_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 2.375,
+   "hz_R": 0.75,
+   "diff": 1.625,
+   "z": 2.953000068664551
+  },
+  {
+   "type": "MNnm09",
+   "instance": "MNnm09_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 1.75,
+   "hz_R": 0.5,
+   "diff": 1.25,
+   "z": 2.9489998817443848
+  },
+  {
+   "type": "MNnm08",
+   "instance": "MNnm08_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 3.25,
+   "hz_R": 1.375,
+   "diff": 1.875,
+   "z": 2.867000102996826
+  }
+ ],
+ "HALT": [
+  {
+   "type": "b3 MN",
+   "instance": "b3 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.0,
+   "hz_R": 11.75,
+   "diff": -11.75,
+   "z": -34.32400131225586
+  },
+  {
+   "type": "b1 MN",
+   "instance": "b1 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.0,
+   "hz_R": 16.125,
+   "diff": -16.125,
+   "z": -26.972000122070312
+  },
+  {
+   "type": "i1 MN",
+   "instance": "i1 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.0,
+   "hz_R": 9.125,
+   "diff": -9.125,
+   "z": -24.503999710083008
+  },
+  {
+   "type": "b2 MN",
+   "instance": "b2 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 2.75,
+   "hz_R": 21.625,
+   "diff": -18.875,
+   "z": -21.48900032043457
+  },
+  {
+   "type": "b1 MN",
+   "instance": "b1 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 18.75,
+   "hz_R": 0.0,
+   "diff": 18.75,
+   "z": 21.31999969482422
+  },
+  {
+   "type": "GNG647",
+   "instance": "GNG647_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 5.25,
+   "hz_R": 19.0,
+   "diff": -13.75,
+   "z": -20.253000259399414
+  },
+  {
+   "type": "b2 MN",
+   "instance": "b2 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 27.125,
+   "hz_R": 9.5,
+   "diff": 17.625,
+   "z": 19.76799964904785
+  },
+  {
+   "type": "b3 MN",
+   "instance": "b3 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 12.25,
+   "hz_R": 0.125,
+   "diff": 12.125,
+   "z": 18.209999084472656
+  },
+  {
+   "type": "GNG653",
+   "instance": "GNG653_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 11.625,
+   "hz_R": 32.0,
+   "diff": -20.375,
+   "z": -15.993000030517578
+  },
+  {
+   "type": "hg1 MN",
+   "instance": "hg1 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 8.875,
+   "hz_R": 23.25,
+   "diff": -14.375,
+   "z": -13.708000183105469
+  },
+  {
+   "type": "ADNM1 MN",
+   "instance": "ADNM1 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 11.875,
+   "hz_R": 0.5,
+   "diff": 11.375,
+   "z": 13.583999633789062
+  },
+  {
+   "type": "ADNM1 MN",
+   "instance": "ADNM1 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 4.25,
+   "hz_R": 15.375,
+   "diff": -11.125,
+   "z": -13.513999938964844
+  },
+  {
+   "type": "GNG653",
+   "instance": "GNG653_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 18.625,
+   "hz_R": 1.625,
+   "diff": 17.0,
+   "z": 13.482999801635742
+  },
+  {
+   "type": "GNG647",
+   "instance": "GNG647_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 15.375,
+   "hz_R": 0.625,
+   "diff": 14.75,
+   "z": 13.050999641418457
+  },
+  {
+   "type": "hg1 MN",
+   "instance": "hg1 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 28.875,
+   "hz_R": 19.125,
+   "diff": 9.75,
+   "z": 12.694999694824219
+  },
+  {
+   "type": "MNhm42",
+   "instance": "MNhm42_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 8.5,
+   "hz_R": 0.0,
+   "diff": 8.5,
+   "z": 11.031000137329102
+  },
+  {
+   "type": "GNG283",
+   "instance": "GNG283(hb2180780757)_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 14.375,
+   "hz_R": 25.125,
+   "diff": -10.75,
+   "z": -10.526000022888184
+  },
+  {
+   "type": "DNa16",
+   "instance": "DNa16(PS014)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 10.75,
+   "hz_R": 2.375,
+   "diff": 8.375,
+   "z": 10.17300033569336
+  },
+  {
+   "type": "MNhm03",
+   "instance": "MNhm03_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 9.75,
+   "hz_R": 2.375,
+   "diff": 7.375,
+   "z": 9.920000076293945
+  },
+  {
+   "type": "DNge086",
+   "instance": "DNge086_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 3.5,
+   "hz_R": 9.5,
+   "diff": -6.0,
+   "z": -8.763999938964844
+  },
+  {
+   "type": "GNG276",
+   "instance": "GNG276_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 4.0,
+   "hz_R": 10.75,
+   "diff": -6.75,
+   "z": -8.592000007629395
+  },
+  {
+   "type": "GNG283",
+   "instance": "GNG283_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 10.0,
+   "hz_R": 1.625,
+   "diff": 8.375,
+   "z": 8.015000343322754
+  },
+  {
+   "type": "DNge127",
+   "instance": "DNge127_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 4.625,
+   "hz_R": 0.875,
+   "diff": 3.75,
+   "z": 7.810999870300293
+  },
+  {
+   "type": "DNp21",
+   "instance": "DNp21(PS236)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 10.375,
+   "hz_R": 17.125,
+   "diff": -6.75,
+   "z": -7.579999923706055
+  },
+  {
+   "type": "Ti flexor MN",
+   "instance": "Ti flexor MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 3.5,
+   "hz_R": 0.0,
+   "diff": 3.5,
+   "z": 7.482999801635742
+  },
+  {
+   "type": "MNad30",
+   "instance": "MNad30_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 2.625,
+   "hz_R": 0.0,
+   "diff": 2.625,
+   "z": 7.482999801635742
+  },
+  {
+   "type": "DNge006",
+   "instance": "DNge006_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 9.375,
+   "hz_R": 17.25,
+   "diff": -7.875,
+   "z": -7.456999778747559
+  },
+  {
+   "type": "MNhm03",
+   "instance": "MNhm03_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 5.875,
+   "hz_R": 12.5,
+   "diff": -6.625,
+   "z": -7.289000034332275
+  },
+  {
+   "type": "hg4 MN",
+   "instance": "hg4 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 2.75,
+   "hz_R": 0.125,
+   "diff": 2.625,
+   "z": 7.25600004196167
+  },
+  {
+   "type": "Ti flexor MN",
+   "instance": "Ti flexor MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 3.0,
+   "hz_R": 0.0,
+   "diff": 3.0,
+   "z": 6.927999973297119
+  },
+  {
+   "type": "DNa16",
+   "instance": "DNa16(PS014)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 9.875,
+   "hz_R": 16.875,
+   "diff": -7.0,
+   "z": -6.434000015258789
+  },
+  {
+   "type": "DNge006",
+   "instance": "DNge006_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 10.25,
+   "hz_R": 3.375,
+   "diff": 6.875,
+   "z": 5.754000186920166
+  },
+  {
+   "type": "DNg41",
+   "instance": "DNg41_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 34.25,
+   "hz_R": 24.125,
+   "diff": 10.125,
+   "z": 5.314000129699707
+  },
+  {
+   "type": "GNG276",
+   "instance": "GNG276_L",
+   "somaSide": "L",
+   "superclass": "cb_motor",
+   "hz_L": 3.875,
+   "hz_R": 0.625,
+   "diff": 3.25,
+   "z": 5.22599983215332
+  },
+  {
+   "type": "hiii2 MN",
+   "instance": "hiii2 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.0,
+   "hz_R": 1.5,
+   "diff": -1.5,
+   "z": -4.89900016784668
+  },
+  {
+   "type": "CvN5",
+   "instance": "CvN5_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 1.5,
+   "hz_R": 0.0,
+   "diff": 1.5,
+   "z": 4.89900016784668
+  },
+  {
+   "type": "MNad46",
+   "instance": "MNad46_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.0,
+   "hz_R": 2.25,
+   "diff": -2.25,
+   "z": -4.572000026702881
+  },
+  {
+   "type": "DNge033",
+   "instance": "DNge033_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 19.0,
+   "hz_R": 25.5,
+   "diff": -6.5,
+   "z": -4.560999870300293
+  },
+  {
+   "type": "DNa06",
+   "instance": "DNa06(PS039)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 14.75,
+   "hz_R": 21.0,
+   "diff": -6.25,
+   "z": -4.394000053405762
+  },
+  {
+   "type": "hi2 MN",
+   "instance": "hi2 MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.0,
+   "hz_R": 1.25,
+   "diff": -1.25,
+   "z": -4.263999938964844
+  },
+  {
+   "type": "DNbe001",
+   "instance": "DNbe001(PS103)_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 42.75,
+   "hz_R": 46.0,
+   "diff": -3.25,
+   "z": -4.245999813079834
+  },
+  {
+   "type": "MNnm11",
+   "instance": "MNnm11_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 6.0,
+   "hz_R": 10.875,
+   "diff": -4.875,
+   "z": -4.184000015258789
+  },
+  {
+   "type": "MNad30",
+   "instance": "MNad30_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.0,
+   "hz_R": 2.125,
+   "diff": -2.125,
+   "z": -4.138000011444092
+  },
+  {
+   "type": "DNg89",
+   "instance": "DNg89_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 7.125,
+   "hz_R": 10.625,
+   "diff": -3.5,
+   "z": -3.7839999198913574
+  },
+  {
+   "type": "DNg31",
+   "instance": "DNg31_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 3.375,
+   "hz_R": 5.75,
+   "diff": -2.375,
+   "z": -3.7720000743865967
+  },
+  {
+   "type": "MNad41",
+   "instance": "MNad41_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 2.125,
+   "hz_R": 0.0,
+   "diff": 2.125,
+   "z": 3.7209999561309814
+  },
+  {
+   "type": "MNnm13",
+   "instance": "MNnm13_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 0.25,
+   "hz_R": 1.25,
+   "diff": -1.0,
+   "z": -3.578000068664551
+  },
+  {
+   "type": "MNnm10",
+   "instance": "MNnm10_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 0.25,
+   "hz_R": 1.25,
+   "diff": -1.0,
+   "z": -3.578000068664551
+  },
+  {
+   "type": "Sternal posterior rotator MN",
+   "instance": "Sternal posterior rotator MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 0.25,
+   "hz_R": 2.0,
+   "diff": -1.75,
+   "z": -3.555999994277954
+  },
+  {
+   "type": "DNg15",
+   "instance": "DNg15_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 10.375,
+   "hz_R": 7.75,
+   "diff": 2.625,
+   "z": 3.5309998989105225
+  },
+  {
+   "type": "Ti flexor MN",
+   "instance": "Ti flexor MN_R",
+   "somaSide": "R",
+   "superclass": "vnc_motor",
+   "hz_L": 0.0,
+   "hz_R": 1.375,
+   "diff": -1.375,
+   "z": -3.5
+  },
+  {
+   "type": "hi2 MN",
+   "instance": "hi2 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 2.375,
+   "hz_R": 0.0,
+   "diff": 2.375,
+   "z": 3.4760000705718994
+  },
+  {
+   "type": "MNnm08",
+   "instance": "MNnm08_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 0.125,
+   "hz_R": 1.125,
+   "diff": -1.0,
+   "z": -3.3359999656677246
+  },
+  {
+   "type": "MNwm35",
+   "instance": "MNwm35_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 1.125,
+   "hz_R": 0.125,
+   "diff": 1.0,
+   "z": 3.3359999656677246
+  },
+  {
+   "type": "DNg111",
+   "instance": "DNg111(hb1573072464)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 0.75,
+   "hz_R": 2.875,
+   "diff": -2.125,
+   "z": -3.309999942779541
+  },
+  {
+   "type": "hiii2 MN",
+   "instance": "hiii2 MN_L",
+   "somaSide": "L",
+   "superclass": "vnc_motor",
+   "hz_L": 1.75,
+   "hz_R": 0.0,
+   "diff": 1.75,
+   "z": 3.1700000762939453
+  },
+  {
+   "type": "DNpe013",
+   "instance": "DNpe013(PS168)_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 6.875,
+   "hz_R": 4.625,
+   "diff": 2.25,
+   "z": 3.1449999809265137
+  },
+  {
+   "type": "GNG648",
+   "instance": "GNG648_R",
+   "somaSide": "R",
+   "superclass": "cb_motor",
+   "hz_L": 6.25,
+   "hz_R": 3.75,
+   "diff": 2.5,
+   "z": 3.122999906539917
+  },
+  {
+   "type": "DNg13",
+   "instance": "DNg13_L",
+   "somaSide": "L",
+   "superclass": "descending_neuron",
+   "hz_L": 3.25,
+   "hz_R": 1.75,
+   "diff": 1.5,
+   "z": 3.0980000495910645
+  },
+  {
+   "type": "DNge101",
+   "instance": "DNge101_R",
+   "somaSide": "R",
+   "superclass": "descending_neuron",
+   "hz_L": 1.75,
+   "hz_R": 3.75,
+   "diff": -2.0,
+   "z": -3.0789999961853027
+  }
+ ]
+}
