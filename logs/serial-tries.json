@@ -241,5 +241,6 @@
  "sc-model_tau5.5-v4.5-s213": 1,
  "ho-r4-top32": 1,
  "ho-r0-rand32-r0": 1,
- "ho-r0-rand32-r1": 1
+ "ho-r0-rand32-r1": 1,
+ "ho-r0-rand32-r2": 1
 }
