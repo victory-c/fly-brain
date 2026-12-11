@@ -1,0 +1,4 @@
+== /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/r0/rand32_r0_lane12/v4.5_s211: seed201, v 4.5, seed 201
+replay of /tmp/tmp4or1akea/decoder.json: upright  4.39 s (max  8.50,   0% finish)  dist  18.7 m  |y| 2.69 m  v 4.50  bailed 0  pop 47,651 sp/s  236s
+{"riders": 48, "finished": 0, "bailed": 0, "left_road": 30, "fell": 18, "lateral_mean": 2.6919249496616735, "lateral_median": 3.5052618980407715, "upright_mean": 4.388139133652051, "upright_max": 8.500099182128906, "offroad_m": 3.5}
+== done Fri Dec 11 03:56:15 AM PST 2026
