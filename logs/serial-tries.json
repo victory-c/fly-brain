@@ -249,5 +249,8 @@
  "ho-e1-r0-top32_lane12-v4.5_s214": 1,
  "ho-e1-r0-top32_lane12-v4.5_s215": 1,
  "ho-e1-r1_s3-top32_lane12-v4.5_s211": 1,
- "ho-e1-r1_s4-top32_lane12-v4.5_s211": 1
+ "ho-e1-r1_s4-top32_lane12-v4.5_s211": 1,
+ "ho-e1-r1_s5-top32_lane12-v4.5_s211": 1,
+ "ho-e1-r2_s3-top32_lane12-v4.5_s211": 1,
+ "ho-e1-r2_s4-top32_lane12-v4.5_s211": 1
 }
