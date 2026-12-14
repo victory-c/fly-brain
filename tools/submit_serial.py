@@ -12,7 +12,9 @@ Order, each link waiting for the one before it (afterany, so a failed link does 
   1. the held-out replays (section 5) of primary rides that are finished or riding now and have none yet;
   2. each remaining primary ride (tools/submit_confirmatory.py's order), followed by its held-out replays;
   3. the 38 secondary rides (tools/submit_secondary.py);
-  4. prediction 3's replays (tools/heldout.py --pred3's four rides, replay seed 201).
+  4. prediction 3's replays (tools/heldout.py --pred3's four rides, replay seed 201);
+  5. exploratory follow-up E1 (tools/explore_e1.py; scrambled-brains PREREGISTRATION.md section 10, entry 2, 2026-12-13): replays
+     (seed 201) of the top-32 and random-32 decoders that exist, then its 19 rides, each followed by its replay.
 A ride with 60 generations, or a job whose name is already in the queue, is skipped, as are held-out replays already on disk.
 A ride the 340 min cap stops short leaves its held-out link to fail (heldout.py refuses fewer than 60 generations); rerun
 this script and it queues that ride again with its replays. Run it from the root of ~/flybrain:
@@ -45,6 +47,7 @@ import heldout  # noqa: E402
 import submit_confirmatory as sc  # noqa: E402
 import submit_secondary as ss  # noqa: E402
 import track_c_all as tc  # noqa: E402
+import explore_e1 as e1x  # noqa: E402
 
 GENS = 60
 MAX_TRIES = 3
@@ -144,6 +147,20 @@ def main():
             links.append((job, args, {**env, "GENS": str(GENS), "REQUIRE_CUDA": "1"}))
     for name, cem in heldout.pred3():  # 4
         ho(name, cem, ("seed201",))
+    # 5: exploratory follow-up E1 (scrambled-brains PREREGISTRATION.md section 10, entry 2): replays of the decoders that exist,
+    # then each E1 ride followed by its replay
+    e1 = {str(cem) for _, _, _, cem in e1x.rides()}
+    for cems in e1x.groups().values():
+        for cem in cems:
+            if str(cem) not in e1 and ss.generations(cem) >= GENS:
+                ho(e1x.replay_name(cem), cem, (e1x.CONDITION,))
+    for job, args, env, cem in e1x.rides():
+        if ss.generations(cem) < GENS:
+            if job not in queued:
+                links.append((job, args, {**env, "GENS": str(GENS), "REQUIRE_CUDA": "1"}))
+            links.append((e1x.replay_name(cem), ["heldout.sbatch", e1x.CONDITION, str(cem)], {}))
+        else:
+            ho(e1x.replay_name(cem), cem, (e1x.CONDITION,))
 
     if a.next:
         return relay(a, queued, links)
