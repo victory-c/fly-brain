@@ -242,5 +242,8 @@
  "ho-r4-top32": 1,
  "ho-r0-rand32-r0": 1,
  "ho-r0-rand32-r1": 1,
- "ho-r0-rand32-r2": 1
+ "ho-r0-rand32-r2": 1,
+ "ho-e1-r0-top32_lane12-v4.5_s211": 1,
+ "ho-e1-r0-top32_lane12-v4.5_s212": 1,
+ "ho-e1-r0-top32_lane12-v4.5_s213": 1
 }
