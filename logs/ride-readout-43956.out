@@ -61,3 +61,14 @@ gen 44  fit best  12.51 mean   4.41  upright  4.17 s (max 12.07,   0% finish)  d
 gen 45  fit best   6.72 mean   3.81  upright  3.61 s (max  6.74,   0% finish)  dist  15.3 m  |y| 2.57 m  v 4.50  bailed 0  pop 36,113 sp/s  126s
 gen 46  fit best   6.34 mean   3.94  upright  3.71 s (max  5.93,   0% finish)  dist  15.7 m  |y| 2.65 m  v 4.50  bailed 0  pop 32,743 sp/s  111s
 gen 47  fit best   7.83 mean   3.87  upright  3.63 s (max  7.30,   0% finish)  dist  15.6 m  |y| 2.60 m  v 4.50  bailed 0  pop 35,626 sp/s  136s
+gen 48  fit best   8.44 mean   4.11  upright  3.88 s (max  8.06,   0% finish)  dist  16.4 m  |y| 2.68 m  v 4.50  bailed 0  pop 36,478 sp/s  149s
+gen 49  fit best  12.94 mean   4.24  upright  3.99 s (max 12.05,   0% finish)  dist  16.9 m  |y| 2.67 m  v 4.50  bailed 0  pop 40,764 sp/s  221s
+gen 50  fit best   8.56 mean   3.91  upright  3.71 s (max  8.20,   0% finish)  dist  15.6 m  |y| 3.11 m  v 4.50  bailed 0  pop 34,899 sp/s  152s
+gen 51  fit best   7.40 mean   4.02  upright  3.81 s (max  7.31,   0% finish)  dist  16.3 m  |y| 2.80 m  v 4.50  bailed 0  pop 35,769 sp/s  136s
+gen 52  fit best  12.47 mean   3.86  upright  3.65 s (max 11.99,   0% finish)  dist  15.4 m  |y| 2.93 m  v 4.50  bailed 0  pop 41,287 sp/s  221s
+gen 53  fit best   9.59 mean   3.96  upright  3.74 s (max  9.15,   0% finish)  dist  15.9 m  |y| 2.60 m  v 4.50  bailed 0  pop 39,067 sp/s  169s
+gen 54  fit best   9.11 mean   4.06  upright  3.84 s (max  8.64,   0% finish)  dist  16.2 m  |y| 2.90 m  v 4.50  bailed 0  pop 38,817 sp/s  160s
+gen 55  fit best   9.41 mean   4.08  upright  3.85 s (max  8.99,   0% finish)  dist  16.4 m  |y| 2.62 m  v 4.50  bailed 0  pop 40,145 sp/s  166s
+gen 56  fit best   7.68 mean   4.07  upright  3.84 s (max  7.16,   0% finish)  dist  16.3 m  |y| 2.84 m  v 4.50  bailed 0  pop 36,047 sp/s  134s
+gen 57  fit best   9.50 mean   4.10  upright  3.87 s (max  9.22,   0% finish)  dist  16.4 m  |y| 2.78 m  v 4.50  bailed 0  pop 39,237 sp/s  171s
+gen 58  fit best   8.77 mean   3.70  upright  3.51 s (max  8.62,   0% finish)  dist  14.9 m  |y| 2.70 m  v 4.50  bailed 0  pop 38,536 sp/s  160s
