@@ -1,0 +1,4 @@
+== /home/s/st/stevejobs/flybrain/fly_brain/results/rungs/r35_s1/top32_lane12/v4.5_s214: seed201, v 4.5, seed 201
+replay of /tmp/tmpxi2a960w/decoder.json: upright  5.47 s (max 15.00,   2% finish)  dist  23.7 m  |y| 3.39 m  v 4.50  bailed 0  pop 38,013 sp/s  755s
+{"riders": 48, "finished": 1, "bailed": 0, "left_road": 43, "fell": 4, "lateral_mean": 3.39264993990461, "lateral_median": 3.510385036468506, "upright_mean": 5.46940915286541, "upright_max": 15.000247955322266, "offroad_m": 3.5}
+== done Sun Dec 27 04:22:45 AM PST 2026
