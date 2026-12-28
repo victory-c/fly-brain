@@ -62,3 +62,16 @@ gen 45  fit best   2.66 mean   1.83  upright  1.68 s (max  2.50,   0% finish)  d
 gen 46  fit best   4.14 mean   1.90  upright  1.75 s (max  3.83,   0% finish)  dist   7.8 m  |y| 0.50 m  v 4.50  bailed 0  pop 3,194,896 sp/s  108s
 gen 47  fit best   4.79 mean   1.81  upright  1.66 s (max  4.43,   0% finish)  dist   7.4 m  |y| 0.48 m  v 4.50  bailed 0  pop 4,136,426 sp/s  136s
 gen 48  fit best   3.89 mean   1.82  upright  1.68 s (max  3.58,   0% finish)  dist   7.5 m  |y| 0.39 m  v 4.50  bailed 0  pop 4,157,071 sp/s  112s
+gen 49  fit best   3.83 mean   1.86  upright  1.71 s (max  3.59,   0% finish)  dist   7.6 m  |y| 0.54 m  v 4.50  bailed 0  pop 3,750,202 sp/s  107s
+gen 50  fit best   4.70 mean   1.84  upright  1.69 s (max  4.36,   0% finish)  dist   7.5 m  |y| 0.47 m  v 4.50  bailed 0  pop 4,371,915 sp/s  136s
+gen 51  fit best   3.16 mean   2.01  upright  1.85 s (max  2.90,   0% finish)  dist   8.3 m  |y| 0.43 m  v 4.50  bailed 0  pop 1,904,930 sp/s  73s
+gen 52  fit best   4.09 mean   1.93  upright  1.78 s (max  3.77,   0% finish)  dist   7.9 m  |y| 0.54 m  v 4.50  bailed 0  pop 3,486,639 sp/s  110s
+gen 53  fit best   4.11 mean   2.03  upright  1.87 s (max  3.80,   0% finish)  dist   8.3 m  |y| 0.43 m  v 4.50  bailed 0  pop 3,884,678 sp/s  115s
+gen 54  fit best   3.54 mean   1.99  upright  1.83 s (max  3.25,   0% finish)  dist   8.2 m  |y| 0.53 m  v 4.50  bailed 0  pop 3,118,453 sp/s  92s
+gen 55  fit best   4.35 mean   1.94  upright  1.78 s (max  4.00,   0% finish)  dist   7.9 m  |y| 0.52 m  v 4.50  bailed 0  pop 3,852,140 sp/s  119s
+gen 56  fit best   4.53 mean   1.98  upright  1.83 s (max  4.18,   0% finish)  dist   8.1 m  |y| 0.53 m  v 4.50  bailed 0  pop 3,731,525 sp/s  124s
+gen 57  fit best   4.19 mean   2.01  upright  1.85 s (max  3.97,   0% finish)  dist   8.2 m  |y| 0.60 m  v 4.50  bailed 0  pop 3,387,967 sp/s  115s
+gen 58  fit best   3.27 mean   1.98  upright  1.83 s (max  3.03,   0% finish)  dist   8.1 m  |y| 0.56 m  v 4.50  bailed 0  pop 2,333,752 sp/s  80s
+gen 59  fit best   4.20 mean   2.12  upright  1.95 s (max  3.86,   0% finish)  dist   8.7 m  |y| 0.67 m  v 4.50  bailed 0  pop 3,094,827 sp/s  108s
+done: best fitness 5.55, results -> results/rungs/r5_s1_w2/top32_lane12/v4.5_s213/cem.json  (100.1 min)
+== done Sun Dec 27 08:19:05 PM PST 2026
