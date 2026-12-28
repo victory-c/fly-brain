@@ -14,3 +14,15 @@ lane-filter gain starts at 0.00 with width 2.0
   after warm-up, DN rates (Hz): DNg02_c_R#225466 17, DNp102(PS212)_L#11846 5, DNg02_b_L#33424 3, DNge070(DNb06)_R#564865 1, DNg02_b_L 1, DNp38_L 3, DNg02_c_R 9, DNp102_L 5, DNge070_R 1
   population 9,666 spikes/s per brain
 gen  0  fit best  12.23 mean   1.25  upright  1.17 s (max 11.73,   0% finish)  dist   5.2 m  |y| 0.50 m  v 4.50  bailed 0  pop 9,437,940 sp/s  502s
+gen  1  fit best   5.05 mean   1.80  upright  1.67 s (max  4.77,   0% finish)  dist   7.4 m  |y| 0.64 m  v 4.50  bailed 0  pop 5,691,558 sp/s  158s
+gen  2  fit best   5.38 mean   1.88  upright  1.74 s (max  5.21,   0% finish)  dist   7.7 m  |y| 0.81 m  v 4.50  bailed 0  pop 3,744,404 sp/s  144s
+gen  3  fit best   4.53 mean   2.11  upright  1.95 s (max  4.16,   0% finish)  dist   8.5 m  |y| 1.03 m  v 4.50  bailed 0  pop 2,446,801 sp/s  101s
+gen  4  fit best   7.05 mean   2.44  upright  2.25 s (max  6.59,   0% finish)  dist   9.9 m  |y| 1.10 m  v 4.50  bailed 0  pop 4,377,420 sp/s  193s
+gen  5  fit best   4.69 mean   2.60  upright  2.41 s (max  4.31,   0% finish)  dist  10.6 m  |y| 1.37 m  v 4.50  bailed 0  pop 1,993,646 sp/s  101s
+gen  6  fit best   5.60 mean   2.46  upright  2.27 s (max  5.15,   0% finish)  dist  10.0 m  |y| 1.24 m  v 4.50  bailed 0  pop 2,333,851 sp/s  123s
+gen  7  fit best   4.61 mean   2.60  upright  2.41 s (max  4.43,   0% finish)  dist  10.5 m  |y| 1.54 m  v 4.50  bailed 0  pop 2,453,099 sp/s  108s
+gen  8  fit best   5.15 mean   2.77  upright  2.57 s (max  4.75,   0% finish)  dist  11.1 m  |y| 1.80 m  v 4.50  bailed 0  pop 1,505,072 sp/s  104s
+gen  9  fit best   7.85 mean   3.30  upright  3.09 s (max  7.41,   0% finish)  dist  13.3 m  |y| 2.30 m  v 4.50  bailed 0  pop 2,416,145 sp/s  176s
+gen 10  fit best   9.54 mean   3.11  upright  2.90 s (max  9.05,   0% finish)  dist  12.4 m  |y| 2.34 m  v 4.50  bailed 0  pop 1,973,942 sp/s  202s
+gen 11  fit best   8.04 mean   3.33  upright  3.13 s (max  7.48,   0% finish)  dist  13.2 m  |y| 2.72 m  v 4.50  bailed 0  pop 1,440,610 sp/s  158s
+gen 12  fit best  12.69 mean   3.99  upright  3.76 s (max 11.87,   0% finish)  dist  16.0 m  |y| 2.77 m  v 4.50  bailed 0  pop 1,623,212 sp/s  253s
