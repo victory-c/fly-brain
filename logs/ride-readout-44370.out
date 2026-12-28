@@ -1,0 +1,16 @@
+          DNge070    DNge070(DNb06)_R        R descending_neuron  1.25  0.88  0.38   0.85
+
+-> results/rungs/r5_s1_w2/top32_lane12/v4.5_s215/probe.json
+init_hold: 29.6 W holds 4.5 m/s
+== 06:19:29 CEM from a blank decoder: r5_s1_w2, top32_lane12, v0=4.5, seed 215, max 340 min
+Tarmac SL9 + 70 kg: 78.2 kg, self-stable 4.70..7.74 m/s; start at 4.5 m/s, gusts 5 Nm, 48 riders on cuda
+sensory gain overrides: {'hs_heading': 150.0, 'hs_lane': 50.0}
+lane filter from results/rungs/r5_s1_w2/top32_lane12/v4.5_s215/probe.json: 5 features: DNg02_b_L -11.4, DNp38_L +10.8, DNg02_c_R +23.5, DNp102_L +12.0, DNge070_R -9.2
+senses : VS_L 16, HS_L 5, HALT_L 104, JO_L 228, LEG1_L 45, VS_R 18, HS_R 5, HALT_R 101, JO_R 247, LEG1_R 20  (789 neurons)
+readout: DNg02_c_R#225466 1, DNge115_L#28687 1, DNge119_L#40001 1, DNp102(PS212)_L#11846 1, DNg02_b_L#33424 1, DNg39_L#62405 1, DNg02_f_R#18183 1, DNg71_R#12670 1, DNg26_R#12480 1, DNg102_R#10710 1, DNg12_a_R#18616 1, DNge149_M#11466 1, DNge104_L#556329 1, DNge070(DNb06)_R#564865 1, DNg102_L#12610 1, DNpe048(SMP367)_L#521776 1, DNpe036_R#47693 1, DNge153_R#28450 1, DNge032_R#514197 1, DNg44_L#12860 1, DNp32_L#556286 1, DNg74_b_L#10520 1, DNge144_L#186380 1, DNae010(PS016)_L#11955 1, DNg81_L#516930 1, DNge181_R#22024 1, DNpe011(PS227)_L#55763 1, DNg14_R#12224 1, DNg23_L#16850 1, DNpe015_L#34468 1, DNge173_L#268258 1, DNpe003(VES081)_R#12753 1, DNg02_b_L 3, DNp38_L 1, DNg02_c_R 2, DNp102_L 1, DNge070_R 1
+brain: results/variants/r5_s1.npz, 166,700 neurons, 789 driven, 40 read out, w_syn 0.5500 mV
+CEM starts from best_theta of results/rungs/r5_s1_w2/top32_lane12/v4.5_s215/init_hold.json; 38 new decoder weights start at 0 with width 0.1
+lane-filter gain starts at 0.00 with width 2.0
+  after warm-up, DN rates (Hz): DNg02_c_R#225466 17, DNp102(PS212)_L#11846 5, DNg02_b_L#33424 3, DNge070(DNb06)_R#564865 1, DNg02_b_L 1, DNp38_L 3, DNg02_c_R 9, DNp102_L 5, DNge070_R 1
+  population 9,666 spikes/s per brain
+gen  0  fit best  12.23 mean   1.25  upright  1.17 s (max 11.73,   0% finish)  dist   5.2 m  |y| 0.50 m  v 4.50  bailed 0  pop 9,437,940 sp/s  502s
