@@ -71,3 +71,7 @@ gen 54  fit best  16.05 mean   6.77  upright  6.43 s (max 15.00,   2% finish)  d
 gen 55  fit best  14.13 mean   7.88  upright  7.48 s (max 13.55,   0% finish)  dist  31.1 m  |y| 2.94 m  v 4.50  bailed 0  pop 68,201 sp/s  261s
 gen 56  fit best  16.23 mean   7.20  upright  6.84 s (max 15.00,   4% finish)  dist  28.6 m  |y| 2.79 m  v 4.50  bailed 0  pop 75,876 sp/s  297s
 gen 57  fit best  16.00 mean   7.86  upright  7.46 s (max 15.00,   4% finish)  dist  31.2 m  |y| 3.03 m  v 4.50  bailed 0  pop 57,922 sp/s  287s
+gen 58  fit best  13.59 mean   6.51  upright  6.22 s (max 12.87,   0% finish)  dist  26.0 m  |y| 3.23 m  v 4.50  bailed 0  pop 55,108 sp/s  251s
+gen 59  fit best  16.11 mean   6.86  upright  6.52 s (max 15.00,   2% finish)  dist  27.4 m  |y| 2.98 m  v 4.50  bailed 0  pop 66,860 sp/s  291s
+done: best fitness 16.23, results -> results/rungs/r4_s1_w1.2/top32_lane12/v4.5_s214/cem.json  (238.5 min)
+== done Tue Dec 29 07:05:26 AM PST 2026
